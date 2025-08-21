@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Gayatri Deshpande — Home</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="topbar" role="banner">
+    <div class="nav-inner">
+      <div class="brand">GD</div>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div style="margin-left:12px;color:var(--muted);font-weight:600;"> <!-- social icons -->
+        <a href="#" style="color:var(--muted);margin-right:8px">📷</a>
+        <a href="#" style="color:var(--muted)">in</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero" id="home" aria-label="Intro">
+    <div class="hero-inner">
+      <div class="role">MGM University · B.Tech CSE</div>
+      <h1>Gayatri<br/>Deshpande</h1>
+      <div class="subtitle">PORTFOLIO</div>
+      <p class="lead">Enthusiastic, organized and self-driven. Comfortable working both independently and in teams. I build Android apps, small AI experiments, and clean web pages.</p>
+      <a class="btn" href="projects.html">View Projects</a>
+    </div>
+  </section>
+
+  <main>
+    <section class="section" id="portfolio">
+      <h2>Portfolio</h2>
+      <div class="grid-3">
+        <div class="card"><div class="badge">Android</div><h3>GST Billing App</h3><p>Generate GST invoices, firebase sync.</p></div>
+        <div class="card"><div class="badge">AI</div><h3>Emotion Detection</h3><p>Facial emotion detection prototype (Python).</p></div>
+        <div class="card"><div class="badge">Java</div><h3>Mood Playlist</h3><p>Suggests songs based on mood detection.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div style="max-width:var(--maxw);margin:14px auto;color:var(--muted);text-align:center;">© <span id="year"></span> Gayatri Deshpande</div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

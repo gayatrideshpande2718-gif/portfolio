@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — Gayatri Deshpande</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    body {
+      background-color: #1e1e1e; /* Grayish black */
+      color: #f5f5f5; /* Light text */
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .panel {
+      background: #2b2b2b;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+    }
+
+    a {
+      color: #4da6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .opentowork {
+      font-size: 1rem;
+      font-style: italic;
+      font-weight: 500;
+      color: #d1aaff;
+      margin-top: 12px;
+      border-left: 4px solid #d1aaff;
+      padding-left: 10px;
+    }
+
+    button.btn {
+      background: #4da6ff;
+      color: white;
+      border: none;
+      padding: 12px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: background 0.3s ease;
+    }
+    button.btn:hover {
+      background: #3385cc;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid #444;
+      margin-bottom: 8px;
+      background: #1e1e1e;
+      color: #f5f5f5;
+    }
+
+    footer {
+      margin-top: 40px;
+      text-align: center;
+      font-size: 0.9rem;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="nav-inner">
+      <div class="brand">GD</div>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main style="padding-top:88px">
+    <section class="section">
+      <h2>Contact</h2>
+      <div class="contact-grid">
+        
+        <!-- Left Panel -->
+        <div class="panel">
+          <p><b>Mobile:</b> <a href="tel:+918446075384">+91 84460 75384</a></p>
+          <p><b>Email:</b> <a href="mailto:gayatrideshpande2718@gmail.com">gayatrideshpande2718@gmail.com</a></p>
+          <p><b>LinkedIn:</b> 
+            <a href="https://www.linkedin.com/in/gayatri-deshpande-983988379" target="_blank">
+              linkedin.com/in/gayatri-deshpande-983988379
+            </a>
+          </p>
+          <p class="opentowork">🌟 Actively seeking internships and entry-level roles in Software, Android, and Web Development.</p>
+        </div>
+
+        <!-- Right Panel -->
+        <div class="panel">
+          <b>Send a quick message</b>
+          <form action="https://formspree.io/f/myzpqezq" method="POST">
+            <input type="text" name="name" placeholder="Your name" required>
+            
+            <input type="email" name="email" placeholder="Your email" required>
+            
+            <textarea name="message" placeholder="Message" required></textarea>
+            
+            <button class="btn" type="submit">Send</button>
+          </form>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © <span id="year"></span> Gayatri Deshpande
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
